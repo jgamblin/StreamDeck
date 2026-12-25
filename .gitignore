@@ -1,0 +1,6 @@
+# full app backups: contain the device serial number and local paths
+backups/
+__pycache__/
+.DS_Store
+# icon file names on this Mac, rebuilt by apply
+.icon-state.json

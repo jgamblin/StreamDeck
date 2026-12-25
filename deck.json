@@ -1,0 +1,96 @@
+{
+  "title_style": {"visible": true, "alignment": "bottom", "color": "#ffffff", "font_family": "", "font_size": 12, "bold": false, "italic": false, "underline": false, "outline": 2},
+  "ignore": ["Default Profile"],
+  "profiles": [
+    {
+      "name": "Home",
+      "app": "*",
+      "pages": [
+        {
+          "name": "Apps",
+          "keys": [
+            {"action": "com.elgato.streamdeck.system.open", "settings": {"path": "\"/Applications/Claude.app\""}, "title": "Claude", "icon": "app"},
+            {"action": "com.elgato.streamdeck.system.open", "settings": {"path": "\"/Applications/iTerm 2.app\""}, "title": "iTerm", "icon": "app"},
+            {"action": "com.elgato.streamdeck.system.open", "settings": {"path": "\"/Applications/zoom.us.app\""}, "title": "Zoom", "icon": "app"},
+            {"action": "com.elgato.streamdeck.system.open", "settings": {"path": "\"/Applications/Slack.app\""}, "title": "Slack", "icon": "app"},
+            {"action": "com.elgato.streamdeck.system.hotkey", "settings": {"press": {"key": "5", "modifiers": ["Cmd", "Shift"]}}, "title": "Capture", "icon": "shot"},
+            {"action": "com.elgato.streamdeck.page.next", "title": "More", "icon": "more"}
+          ]
+        },
+        {
+          "name": "System",
+          "keys": [
+            {"action": "com.elgato.streamdeck.system.multimedia", "settings": {"actionIdx": 4}},
+            {"action": "com.elgato.streamdeck.system.multimedia", "settings": {"actionIdx": 6}},
+            {"action": "com.elgato.streamdeck.system.multimedia", "settings": {"actionIdx": 5}},
+            {"action": "com.nativehardwaremonitor.cpu", "settings": {"graphStyle": "area", "pollingRate": 2000, "timeWindow": 60}},
+            {"action": "com.nativehardwaremonitor.ram", "settings": {"graphStyle": "area", "pollingRate": 2000, "timeWindow": 60}},
+            {"action": "com.elgato.streamdeck.page.previous", "title": "Back", "icon": "back"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Claude Desktop",
+      "app": "/Applications/Claude.app",
+      "pages": [
+        {
+          "name": "Code tab",
+          "keys": [
+            {"action": "com.elgato.streamdeck.system.hotkey", "settings": {"press": {"key": "N", "modifiers": ["Cmd"]}}, "title": "New", "icon": "new"},
+            {"action": "com.elgato.streamdeck.system.hotkey", "settings": {"press": {"key": "Tab", "modifiers": ["Ctrl"]}}, "title": "Next", "icon": "next"},
+            {"action": "com.elgato.streamdeck.system.hotkey", "settings": {"press": {"key": "Escape"}}, "title": "Stop", "icon": "stop"},
+            {"action": "com.elgato.streamdeck.system.hotkey", "settings": {"press": {"key": "D", "modifiers": ["Cmd", "Shift"]}}, "title": "Diff", "icon": "diff"},
+            {"action": "com.elgato.streamdeck.system.hotkey", "settings": {"press": {"key": "M", "modifiers": ["Cmd", "Shift"]}}, "title": "Mode", "icon": "mode"},
+            {"action": "com.elgato.streamdeck.system.hotkey", "settings": {"press": {"key": "QuoteLeft", "modifiers": ["Ctrl"]}}, "title": "Terminal", "icon": "terminal"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Claude Code CLI",
+      "app": "/Applications/iTerm 2.app",
+      "pages": [
+        {
+          "name": "Drive",
+          "keys": [
+            {"action": "com.elgato.streamdeck.system.text", "settings": {"send_enter": true, "text": "claude", "typing_mode": true}, "title": "Claude", "icon": "new"},
+            {"action": "com.elgato.streamdeck.system.hotkey", "settings": {"press": {"key": "Return"}}, "title": "Enter", "icon": "enter"},
+            {"action": "com.elgato.streamdeck.system.hotkey", "settings": {"press": {"key": "Escape"}}, "title": "Stop", "icon": "stop"},
+            {"action": "com.elgato.streamdeck.system.hotkey", "settings": {"press": {"key": "Tab", "modifiers": ["Shift"]}}, "title": "Mode", "icon": "mode"},
+            {"action": "com.elgato.streamdeck.system.text", "settings": {"send_enter": true, "text": "/compact", "typing_mode": true}, "title": "Compact", "icon": "compact"},
+            {"action": "com.elgato.streamdeck.page.next", "title": "More", "icon": "more"}
+          ]
+        },
+        {
+          "name": "Session",
+          "keys": [
+            {"action": "com.elgato.streamdeck.system.text", "settings": {"send_enter": true, "text": "claude --continue", "typing_mode": true}, "title": "Continue", "icon": "resume"},
+            {"action": "com.elgato.streamdeck.system.hotkey", "settings": {"press": {"key": "O", "modifiers": ["Ctrl"]}}, "title": "Log", "icon": "transcript"},
+            {"action": "com.elgato.streamdeck.system.text", "settings": {"send_enter": true, "text": "/usage", "typing_mode": true}, "title": "Usage", "icon": "usage"},
+            {"action": "com.elgato.streamdeck.system.text", "settings": {"send_enter": false, "text": "/clear", "typing_mode": true}, "title": "Clear", "icon": "clear"},
+            {"action": "com.elgato.streamdeck.system.hotkey", "settings": {"press": {"key": "C", "modifiers": ["Ctrl"]}}, "title": "Ctrl C", "icon": "stop"},
+            {"action": "com.elgato.streamdeck.page.previous", "title": "Back", "icon": "back"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zoom",
+      "app": "/Applications/zoom.us.app",
+      "pages": [
+        {
+          "name": "Meeting",
+          "keys": [
+            {"action": "com.elgato.streamdeck.system.hotkey", "settings": {"press": {"key": "A", "modifiers": ["Cmd", "Shift"]}}, "title": "Mute", "icon": "mic"},
+            {"action": "com.elgato.streamdeck.system.hotkey", "settings": {"press": {"key": "V", "modifiers": ["Cmd", "Shift"]}}, "title": "Video", "icon": "video"},
+            {"action": "com.elgato.streamdeck.system.hotkey", "settings": {"press": {"key": "S", "modifiers": ["Cmd", "Shift"]}}, "title": "Share", "icon": "share"},
+            {"action": "com.elgato.streamdeck.system.hotkey", "settings": {"press": {"key": "Y", "modifiers": ["Opt"]}}, "title": "Hand", "icon": "hand"},
+            {"action": "com.elgato.streamdeck.system.hotkey", "settings": {"press": {"key": "H", "modifiers": ["Cmd", "Shift"]}}, "title": "Chat", "icon": "chat"},
+            {"action": "com.elgato.streamdeck.system.hotkey", "settings": {"press": {"key": "U", "modifiers": ["Cmd"]}}, "title": "People", "icon": "people"}
+          ]
+        }
+      ]
+    }
+  ]
+}
